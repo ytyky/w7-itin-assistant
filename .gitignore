@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+*.egg-info/
+
+# Generated output (contains personal data — do not commit)
+output/
+!output/.gitkeep
+
+# Cached IRS PDF (auto-downloaded at runtime)
+forms/*.pdf
+
+# Test data with personal info
+test_data*.json
+
+# OS
+.DS_Store
